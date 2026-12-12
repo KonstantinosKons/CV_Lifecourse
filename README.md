@@ -2,7 +2,7 @@
 
 Analytical code for the lifetime risk and life years lost analyses in:
 
-**The cardiovascular disease landscape across the life course: a nationwide population study**
+**Lifetime risk and life-years lost for cardiovascular diseases in Sweden: a nationwide registry-based study**
 
 The code estimates, for a given diagnosis in the Swedish adult population:
 
@@ -128,7 +128,8 @@ MI_lyl <- calculate_LYL(
 
 ## Citation
 
-If you use this code, please cite the paper above. <!-- TODO: full citation -->
+If you use this code, please cite the paper below. <!-- TODO: full citation -->
+**[Lifetime risk and life-years lost for cardiovascular diseases in Sweden: a nationwide registry-based study](https://doi.org/10.1016/j.lanepe.2026.101967)**
 
 ## Contact
 
