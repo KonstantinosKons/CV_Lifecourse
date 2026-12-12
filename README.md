@@ -128,7 +128,7 @@ MI_lyl <- calculate_LYL(
 
 ## Citation
 
-If you use this code, please cite the paper below. <!-- TODO: full citation -->
+If you use this code, please cite the following publication:
 **[Lifetime risk and life-years lost for cardiovascular diseases in Sweden: a nationwide registry-based study](https://doi.org/10.1016/j.lanepe.2026.101967)**
 
 ## Contact
