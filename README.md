@@ -2,7 +2,7 @@
 
 Analytical code for the lifetime risk and life years lost analyses in:
 
-**Lifetime risk and life-years lost for cardiovascular diseases in Sweden: a nationwide registry-based study**
+**[Lifetime risk and life-years lost for cardiovascular diseases in Sweden: a nationwide registry-based study](https://doi.org/10.1016/j.lanepe.2026.101967)**
 
 The code estimates, for a given diagnosis in the Swedish adult population:
 
